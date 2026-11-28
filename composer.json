@@ -5,6 +5,7 @@
     "keywords": ["bluesky", "bluesky", "notifier"],
     "homepage": "https://symfony.com",
     "license": "MIT",
+    "abandoned": "symfony/bluesky-notifier",
     "authors": [
         {
             "name": "Fabien Potencier",
