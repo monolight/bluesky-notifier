@@ -1,6 +1,26 @@
 Bluesky Notifier
 ================
 
+> [!WARNING]
+> **Abandoned.** This package is no longer maintained. Use
+> [`symfony/bluesky-notifier`](https://packagist.org/packages/symfony/bluesky-notifier)
+> `^8.2` instead, which now includes hashtag facet support.
+
+Migrating to symfony/bluesky-notifier
+-------------------------------------
+
+```
+composer remove ml/bluesky-notifier
+composer require symfony/bluesky-notifier:^8.2
+```
+
+`symfony/bluesky-notifier` `^8.2` requires `symfony/notifier` `^8.2`. The namespace,
+classes, options and DSN are the same, so no code changes are needed.
+
+If you registered the `notifier.transport_factory.bluesky` service yourself, remove
+it. FrameworkBundle registers the transport factory automatically for
+`symfony/bluesky-notifier`.
+
 Provides [Bluesky](https://bsky.app/) integration for Symfony Notifier.
 
 DSN example
